@@ -5,7 +5,7 @@ Roblox executor, scripts, cheat
 ## Quick Installation
 -------------------------------------------------------------------------------------------------------
 1. Download Solara Executor
-2. Extract the downloaded ZIP file to a preferred location on your system.
+2. Extract the downloaded RAR file to a preferred location on your system.
 3. Disable Microsoft Windows Defender
 4. Run Bootstrapper
 -------------------------------------------------------------------------------------------------------
